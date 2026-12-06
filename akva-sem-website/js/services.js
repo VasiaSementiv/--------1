@@ -1,0 +1,1 @@
+(() => {\n  "use strict";\n  const year = document.getElementById("info-year");\n  if (year) year.textContent = new Date().getFullYear();\n})();\n
